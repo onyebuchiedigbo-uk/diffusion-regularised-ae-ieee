@@ -1,3 +1,9 @@
+> **Revision branch.** This branch contains the revised pipeline prepared for the IEEE Access
+> resubmission: see [REVISION.md](REVISION.md) for the anomalies found in the submitted code,
+> how each one is fixed, and how to run the new experiments. The code exactly as submitted
+> (and archived on Code Ocean, DOI 10.24433/CO.3121641.v1) is preserved in `legacy_submitted/`;
+> the description below refers to that original version.
+
 # Diffusion‑Regularised Autoencoder
 
 This repository contains the code and experiments for a diffusion‑regularised autoencoder for high‑fidelity image reconstruction on CIFAR‑10. The code implements autoencoder warm‑start, joint optimisation with a latent‑space diffusion denoiser, evaluation metrics (PSNR, SSIM, LPIPS, FID), and ablation studies over latent dimension and diffusion schedule.

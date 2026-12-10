@@ -9,3 +9,8 @@ checkpoints/
 figures/
 results/
 *.csv
+runs/
+logs/
+*.ckpt
+*.npz
+.pytest_cache/

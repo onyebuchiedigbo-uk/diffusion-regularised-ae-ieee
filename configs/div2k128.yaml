@@ -1,0 +1,17 @@
+# Train on random 128x128 DIV2K patches; test on full Kodak-24 images (tiled).
+run_name: div2k128_proposed
+dataset: div2k
+data_dir: ./data
+image_size: 128
+batch_size: 64
+eval_batch_size: 64
+train_repeats: 100         # 800 images x 100 random crops per epoch
+latent_dim: 4096
+den_tokens: 32
+skip_mode: none
+latent_norm: layernorm
+use_diffusion: true
+decode_denoised: true
+warm_epochs: 10
+joint_epochs: 20
+metric_fid: false          # 24 test images: FID is not meaningful

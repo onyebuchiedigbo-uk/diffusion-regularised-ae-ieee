@@ -1,0 +1,13 @@
+run_name: celeba64_proposed
+dataset: celeba
+data_dir: ./data
+image_size: 64
+batch_size: 128
+latent_dim: 1024
+den_tokens: 16
+skip_mode: none
+latent_norm: layernorm
+use_diffusion: true
+decode_denoised: true
+warm_epochs: 10
+joint_epochs: 20

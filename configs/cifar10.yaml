@@ -1,0 +1,21 @@
+# Proposed model on CIFAR-10 (32x32). Every other experiment is defined as
+# overrides of a dataset file like this one (see scripts/sweeps.py).
+run_name: cifar10_proposed
+dataset: cifar10
+data_dir: ./data
+image_size: 32
+batch_size: 128
+latent_dim: 256            # 0.25 latent values per pixel (12:1 value compression)
+den_tokens: 8
+skip_mode: none            # genuine bottleneck
+latent_norm: layernorm
+bottleneck: ae
+use_diffusion: true
+timesteps: 100
+schedule: cosine
+freeze_encoder: false
+decode_denoised: true
+mu_dd: 0.5
+lambda_mode: dynamic
+warm_epochs: 20
+joint_epochs: 30
